@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" />
+  <title>Annual Tech Symposium 2026 - Event Registration</title>
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="registration-screen">
+    <!-- Registration Card -->
+    <form class="registration-card" id="regForm">
+      <!-- Embedded Green Calendar Icon (Matches Figma 1:1) -->
+      <div class="akar-icons-calendar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+          <line x1="16" y1="2" x2="16" y2="6"></line>
+          <line x1="8" y1="2" x2="8" y2="6"></line>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+        </svg>
+      </div>
+
+      <div class="annual-tech">Annual Tech Symposium 2026</div>
+      <p class="text-wrapper-3">Fill in your details below to reserve your seat</p>
+
+      <div class="div">
+        <label class="p" for="fullName"><span class="text-wrapper">Full Name </span><span class="span">*</span></label>
+        <input class="input-box-name" id="fullName" type="text" placeholder="Enter your full name" required />
+      </div>
+
+      <div class="div">
+        <label class="p" for="email"><span class="text-wrapper">Email Address </span><span class="span">*</span></label>
+        <input class="input-box-email" id="email" type="email" placeholder="Enter your email address" required />
+      </div>
+
+      <div class="div">
+        <label class="div-2" for="phone"><span class="text-wrapper">Phone Number </span><span class="span">*</span></label>
+        <input class="input-box-phone" id="phone" type="tel" placeholder="Enter your mobile number" required />
+      </div>
+
+      <div class="field-track">
+        <label class="div-2" for="track"><span class="text-wrapper">Select Event Track </span><span class="span">*</span></label>
+        <select class="input-box-event" id="track" required>
+          <option value="" disabled selected>Choose an event track</option>
+          <option value="uiux">UI/UX Design Workshop</option>
+          <option value="webdev">Full-Stack Web Development</option>
+          <option value="ai">Generative AI & Cloud</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-register">
+        <span class="text-wrapper-4">REGISTER NOW</span>
+      </button>
+    </form>
+
+    <!-- Confirmation Card (Shown on Submit) -->
+    <div class="registration-card confirmation-card" id="confirmCard" style="display: none;">
+      <div class="akar-icons-calendar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </div>
+      <div class="annual-tech">Registration Successful!</div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("regForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("regForm").style.display = "none";
+      document.getElementById("confirmCard").style.display = "flex";
+    });
+  </script>
+</body>
+</html>

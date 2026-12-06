@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.registration-screen {
+  background-color: #f1f5f9;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.registration-screen .registration-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 422px;
+  padding: 28px 24px;
+  gap: 14px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: var(--card-shadow, 0 10px 25px rgba(0, 0, 0, 0.08));
+}
+
+.registration-screen .akar-icons-calendar {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registration-screen .akar-icons-calendar svg {
+  width: 100%;
+  height: 100%;
+}
+
+.registration-screen .annual-tech {
+  font-family: var(--title-heading-font-family, "Inter", sans-serif);
+  font-weight: var(--title-heading-font-weight, 700);
+  font-size: 23px;
+  line-height: 1.2;
+  color: #0f172a;
+  text-align: center;
+}
+
+.registration-screen .text-wrapper-3 {
+  font-family: "Inter", Helvetica, sans-serif;
+  font-style: italic;
+  font-size: 13px;
+  color: #334155;
+  text-align: center;
+  margin-top: -6px;
+  margin-bottom: 4px;
+}
+
+.registration-screen .div,
+.registration-screen .field-track {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  gap: 6px;
+}
+
+.registration-screen .p,
+.registration-screen .div-2 {
+  font-family: "Inter", Helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  text-align: center;
+}
+
+.registration-screen .text-wrapper {
+  color: #334155;
+}
+
+.registration-screen .span {
+  color: #ef4444;
+}
+
+.registration-screen .input-box-name,
+.registration-screen .input-box-email,
+.registration-screen .input-box-phone,
+.registration-screen .input-box-event {
+  width: 100%;
+  height: 44px;
+  padding: 10px 14px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-family: "Roboto Mono", monospace, sans-serif;
+  font-size: 14px;
+  color: #0f172a;
+  text-align: center;
+  outline: none;
+}
+
+.registration-screen .input-box-name::placeholder,
+.registration-screen .input-box-email::placeholder,
+.registration-screen .input-box-phone::placeholder {
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.registration-screen .input-box-name:focus,
+.registration-screen .input-box-email:focus,
+.registration-screen .input-box-phone:focus,
+.registration-screen .input-box-event:focus {
+  border-color: var(--primaryblue, #2563eb);
+}
+
+.registration-screen .btn-register {
+  display: flex;
+  width: 100%;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  background-color: var(--primaryblue, #2563eb);
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.registration-screen .text-wrapper-4 {
+  font-family: "Inter", Helvetica, sans-serif;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
